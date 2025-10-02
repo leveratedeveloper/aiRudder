@@ -1,0 +1,5 @@
+[29-Sep-2025 07:28:04 UTC] PHP Warning:  Undefined property: WP_Ajax_Upgrader_Skin::$api in /Users/fauzanhabiburrohman/Local Sites/ai-rudder/app/public/wp-admin/includes/class-theme-upgrader.php on line 160
+[30-Sep-2025 06:46:09 UTC] PHP Warning:  Unknown: Failed to open stream: No such file or directory in Unknown on line 0
+[30-Sep-2025 06:46:09 UTC] PHP Fatal error:  Failed opening required '/Volumes/Install Local/Local.app/Contents/Resources/extraResources/local-bootstrap.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in Unknown on line 0
+[30-Sep-2025 06:46:09 UTC] PHP Warning:  Unknown: Failed to open stream: No such file or directory in Unknown on line 0
+[30-Sep-2025 06:46:09 UTC] PHP Fatal error:  Failed opening required '/Volumes/Install Local/Local.app/Contents/Resources/extraResources/local-bootstrap.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in Unknown on line 0
